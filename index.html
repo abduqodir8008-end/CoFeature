@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abduqodir Abduqdoirov — Frontend Developer</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjAwOCAyMDQ4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgICAgIDxwYXRoIGZpbGw9IiMwYTBkMTIiIGQ9Ik0wIDBoMjAwOHYyMDQ4SDB6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTExNjEuNTggNzA3LjkxNmMxOS4zNS0xLjI3NSA1NS43OS0uMDIxIDc2Ljc2LS4wMzhsMTU4LjU4LS4xMzdjLTI0Ljc2IDI5LjE4NC01MS42MiA2NS4zMDUtNzUuNDUgOTUuOTAxLTM0Ljc2LTEuMjU2LTcxLjQuMzU0LTEwNi4yOS0uMjc4LTE0LjA5LS4yNTUtMjkuNjkuNTUyLTQzLjYzLS4zOC0xMS4xMSA1LjgxOS0yOC4zOSAxNy4wNzItMzkuNTggMjMuODk2LTI0LjY5IDE1LjE3Ni00OS41MSAzMC4xMjEtNzQuNDcgNDQuODM0IDEuMzEgMjQuODk4LjM1IDU4Ljg2Mi4zNyA4NC4zMjkgMzcuNTQtMjEuMzU4IDc0LjkxLTQ2LjM0NiAxMTIuNTQtNjcuNjcyIDE0Ljk5Ljg4OCAzMi45My4wNjEgNDguMTkuMzAxIDM5LjI4LjYxNyA3OS4zNy0uODE3IDExOC41NS0uMTQ5LTI1LjA2IDMxLjgwNS01MC4zMSA2My40NTgtNzUuNzYgOTQuOTU4LTYuMTIuNzY4LTI0LS4zODYtMzEuMDMtLjM4NGwtNjAuNDItLjA5Ni0xMTIuODMgNjcuODZjMS4xIDE5LS4yOSA0MC4yMS0uMjkgNTkuMzRsLjA3IDkxLjljLTkuMzcgNS4xNi0yMi42MSAxNC4yLTMxLjg2IDIwLjEzbC02NC43MyA0MS43Yy0uODQtNDkuODQtLjA2LTEwMS43LS4wMy0xNTEuNjlsLS4wMi0yOTQuMjM0YzY2LjI4LTM3LjU2OSAxMzMuOTYtNzIuODMyIDIwMC4zMy0xMTAuNzl6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTEwMDkuNTQgNDI2Ljk1OGMyNS44MyAxNy4yNDIgNTYuNjYgMzUuMTI2IDgzLjM2IDUxLjc1NmwxNzYuNzQgMTEwLjM3OWMtMzIuNjggMTcuMjg3LTY3Ljc3IDM0LjYwMi05OS44NSA1Mi4zM2wtMTYwLjM3LTk3Ljk1NWMtNjEuMDQgMzguOTQyLTEyNC40NiA3Ny4zOTEtMTg2LjA4IDExNS42NjRsLTUwLjAxIDMwLjk5MmMtNy41OCA0LjcwOS0yMS41OCAxMi45MTItMjguMDEgMTguMjM5bC0uMDggMTk3LjA0Mi0uMSA1MS4yMDFjLS4wMiA2LjI1My0uNDkgMjIuNTE0LjU2IDI4LjA5OS0xMC4yNSA2LjA0My0yNC44NCAxNC45NDktMzQuNDggMjEuMTA1LTcuMTEgNC41My01My43NSAzNy41NC01Ny40MSAzNy44NyAyLjY3IDIuNDQgNC40MiAzLjc0IDYuMzMgNi44NmwtOS45Mi02LjA0Yy0xLjU0LTk5LjYzNCAxLjQxLTE5OS45OS4yOC0yOTkuNjg5LS4zNi0zMS4zMjIuODUtNjMuMjMzLS4xMi05NC40NjIgOC44NS02LjIxNCAyMy44MS0xNC44NTIgMzMuMzYtMjAuNzIybDY1LjM4LTQwLjM4Yzg1Ljk4LTUzLjY3NCAxNzUuMzgtMTA3Ljc1MiAyNjAuNDEtMTYyLjI4OXoiLz4KICAgICAgICA8cGF0aCBmaWxsPSIjZjJiNzA1IiBkPSJNNzQ1LjcwOSA5ODQuNzA1YzcuNzA5IDMuNTA3IDIwLjQxNyAxMS44NjUgMjcuOTc4IDE2LjUyNWw0Ni43MTkgMjguNzRjMzUuODg1IDIxLjk4IDg0LjA1OSA0OS4yOSAxMTcuODMzIDcyLjUxbC0uMTQ5IDEyMC0xNjYuMjU3LTEyNy40M2MtMjMuNTk2LTE0LjQxLTQ4Ljk4My0zMC44Ni03Mi42ODMtNDQuNTEtMS45MTEtMy4xMi0zLjY1Ni00LjQyLTYuMzI3LTYuODYgMy42NTItLjMzIDUwLjI5NC0zMy4zNCA1Ny40MDQtMzcuODcgOS42NC02LjE1NiAyNC4yMy0xNS4wNjIgMzMuODctMTkuMTA1eiIvPgogICAgICAgIDxwYXRoIGZpbGw9IiNmMmI3MDUiIGQ9Ik01MDYuOTgyIDEzNzcuMzJjMTUuNjI2LS4zNyA2OC41OTMtMy4zNyA4MC4wNzggNC41OSA2Ljg0NyA0Ljc0IDEyLjQyNSAxMi4yOCAxMy42MjQgMjAuNjIgMS4xIDcuNjYuOTczIDYwLjE2LS4yMDcgNjcuMjQtLjkwNSA1LjQzLTIuNzc5IDEwLjYzLTYuMTQxIDE1LjAzLTUuMTU0IDYuNzQtMTIuMTcgOS44LTIwLjM3NyAxMC44My0xNi4xMTItLjA0LTY2LjE2IDMuNy03OC4xMTQtMy4zNS02LjQyLTMuNzgtMTEuODI2LTEwLjE0LTEzLjM2NC0xNy41NC0yLjYwNi0xMi41NC0yLjE1Mi01OS4zLS4yOTQtNzIuNTQuNTk1LTQuMjQgMS41MjYtOC4xOSAzLjkyOS0xMS43OSA0LjgxOS03LjIzIDEyLjU3NS0xMS4yOSAyMC44NjYtMTMuMDl6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iIzBhMGQxMiIgZD0iTTUwNS4zODYgMTM5OC4wNGMxMi4xOS0uNDYgNjQuNzUxLTIuOTYgNzIuNjYgMi43NCAyLjMzOSAxLjY4IDIuNTA4IDYuNzggMi42NjEgOS40My41MTIgOC44OS0uNDAxIDE3Ljk2LS4zOTUgMjYuODguMDA2IDEwLjI3IDEuNzAzIDIxLjM5LS4zMjcgMzEuNS0uNDkzIDIuNDYtMS43NzYgMy45MS0zLjQgNS43My03LjEyMSAxLjUtNjMuNjU5IDEuNzctNzAuMzA5LS4xMy0yLjQwNy0yLjQ4LTQuMzgzLTcuMzctNC4yNjEtMTAuNjYuNTEtMTMuODItNC4wNTctNTUuNzcgMy4zNzEtNjUuNDl6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTEwMzYuMjQgMTM3Ny4yNmMyMC4zMy0uMTEgNDAuNzEtLjI2IDYxLjAzLS4yMyAxMS4wMy4wMiAyMS4wNy41NSAyOS4wNCA5LjEgNC4xNiA0LjU1IDcuMDcgMTAuMTIgOC40MyAxNi4xNCAxLjk1IDguNTEgMS4yNyAyNS41OSAxLjIyIDM0Ljc5LS4wMSAxOS40Ny0uMjYgMzguOTUtLjc2IDU4LjQxLTE1LjMxLjc0LTMzLjUyLjEzLTQ4Ljk5LjEyLTE0LjkzLS4wMi00NS4wMSAyLjY4LTU3LjI5LTMuMzgtMjAuMzMtMTUuNDgtMTQuMzktNDIuMzQtMTMuOTktNjUuOTMgMzMuMDMtLjUgNjYuODItLjE0IDk5LjktLjEzLjExLTQuODUgMS43OC0yMS45Ny0yLTI1LjMxLTYuMDgtNS4zOS03OC4wNi0yLjk4LTkwLjk4LTIuOTRsMTQuMzktMjAuNjR6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iIzBhMGQxMiIgZD0iTTEwMzUuMzQgMTQ0Ni4xNGw3OS41OS4wNi0uMTMgMjguOTJjLTEzLjY0LjA3LTY3LjQ0IDIuMTctNzYuOTYtMi42LTMuNzUtNC4zOS0yLjU1LTE5Ljg4LTIuNS0yNi4zOHoiLz4KICAgICAgICA8cGF0aCBmaWxsPSIjZjJiNzA1IiBkPSJNMTY3Mi4wNyAxMzc3LjJjMjEuMjQtLjA5IDQ3LjA4LTEuMTYgNjcuOTEuMzMgMzMuNjcgMi40MSAyNy4wNiA0My43NSAyNi43MSA2OC42OC0zMi40OC4zOS02NS42Ni0uNjctOTcuOTIuMzJsLS4xMSA0LjM2Yy0uODcgMzUuMzkgMTUuMDYgMjQuMTMgNDUuODQgMjQuMjhsNTIuMzYtLjAzLS4xNCAyMGMtMTUuODUuOTItOTIuNTEgMi40NC0xMDIuMDYtMS44NC02LjE5LTIuNzgtMTIuNjktOS40Ny0xNC43Ny0xNi0zLjczLTExLjc3LTQuMjctNzMuOTQgMS4zMy04NC40MSA0LjM4LTguMTggMTIuMjQtMTIuOTcgMjAuODUtMTUuNjl6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iIzBhMGQxMiIgZD0iTTE2NzIuNTcgMTM5OC4wOWMyMS4zOC0xLjEgNDMuOTEtLjEyIDY1LjM1LS4wNSAxMS4xMy4wMyA4LjkzIDE5LjQ1IDcuNzUgMjYuOTRsLTEuNjQgMS4xMy03NS4yNS4xNi0uMDktMi41NWMtLjMzLTkuMTktMi4xOS0xOS4xMyAzLjg4LTI1LjYzeiIvPgogICAgICAgIDxwYXRoIGZpbGw9IiNmMmI3MDUiIGQ9Ik04NTAuNzM2IDEzNzcuNGMuNzkzLS4wMyAxLjU4Ny0uMDYgMi4zODEtLjA5IDE2LjQ0Ny0uNDYgMzMuOTYyLjI5IDUwLjIxNS0uMzQgNDguMzQ2LTEuODggMzkuOTg5IDM0LjM4IDM5LjYwNCA2OS4zNS0zMS4yLjk0LTY1LjYyOS0uMS05Ny4zMDEuMTYtLjA1NSA3LjI2LTIuMjI2IDI5LjczIDEwLjA5MSAyOS4zOCAxMi4zNjMtLjM0IDI0LjM2MS0uNzUgMzYuODA0LS42OGw1MC4xNjgtLjAxLjA0NCAyMC4yMmMtMjkuODk1IDEuMTYtNjAuODYxLjA3LTkwLjc1NC4yMS0xMC4wMDIuODEtMjQuNTg2LTEwLjUtMjUuNjE0LTIwLjctMi4zNzMtMjMuNTQtMi4wMDgtNTAuODEtLjM3Ni03NC40Mi43OTMtMTEuNDcgMTQuMDAzLTIwLjkxIDI0LjczOC0yMy4wOHoiLz4KICAgICAgICA8cGF0aCBmaWxsPSIjMGEwZDEyIiBkPSJNODQ5Ljc0NyAxMzk4LjEyYzIxLjMwNS0xLjYxIDQ1LjgzMi4xMSA2Ny4zMTYuMDYgOC42MTUtLjAyIDcuMDIgMjIuMTQgNS43NyAyNy4xNWwtMS42ODguOC03NS40NTIuMTNjLS4yNDctOS44Ni0yLjA5OS0yMC44NiA0LjA1NC0yOC4xNHoiLz4KICAgICAgICA8cGF0aCBmaWxsPSIjZjJiNzA1IiBkPSJNMzE5LjU4NCAxMzc3LjM5YzMxLjc4Ni0uNCA2My41NzUtLjM4IDk1LjM2LjA4bC4wNTQgMjAuMzRjLTEyLjczNi4wNy04Ny41MDYtLjc2LTk0Ljc4NS45Mi01LjU3NCA1LjU2LTUuNjE5IDY4LjIyLTEuOTkgNzMuOSA3LjA0OSA0LjMzIDMyLjczNyAyLjY4IDQyLjI3NyAyLjU2bDU0LjQ4LjAxLS4wMzcgMjAuMjhjLTE2LjEzNS45NC05Mi4yNjggMi4xMi0xMDIuMTM3LTEuNzgtNi4zNDUtMi41MS0xMi44LTkuMDgtMTUuMTQ3LTE1LjQ4LTMuNTk1LTkuOC0zLjc0OC03Ni4zMyAxLjAxOC04NS4yMSA0LjI3Ni03Ljk4IDEyLjM1LTEzLjMgMjAuOTA3LTE1LjYyeiIvPgogICAgICAgIDxwYXRoIGZpbGw9IiNmMmI3MDUiIGQ9Ik0xMzM2LjU3IDEzNzcuMmM2LjkzLS4xMiAxMi43Mi4xMSAxOS42Ni40OC40IDE1LjQ5LTIuNjEgODQuNTIgMi4yNyA5My40MSAxLjUxIDIuNzYgMy40NSAzLjE4IDYuMzcgMy43OSA1LjUyIDEuMTQgNTEuMzggMS4wNiA1OC41LjM2IDIuNDMtLjI0IDYuNzYtLjc0IDguNTItMi42MSA1LjE4LTUuNDkgMi44NC04My41MyAyLjgxLTk1LjM4IDYuODctLjE4IDEzLjM3LjA2IDIwLjI0LjI4bC4xOSAyMi43MmMuMTUgMjMuNzcgMS4wOCA0OC40NC0uNzMgNzIuMDEtLjY2IDguNjQtMTAuNTIgMjAuNDgtMTkuMzEgMjIuMDktMTcuNTcgMy4yMy0zNS45NS4zNC01My45MyAxLjUyLTExLjYuNzctMjcuOTQgMS4zMS0zNi4xNy04LjI5LTIuNTMtMi45OC03LjI5LTguNjMtNy41Ni0xMi42My0xLjk3LTI5LjkzLTEuMi02OC4wNS0uODYtOTcuNzV6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTcyMi41MzkgMTMzMy45N2MxNS45MDgtLjUgMzQuNTcuMDYgNTAuNjg4LjEzLTQuODM5IDYuMzgtOS43MzggMTMuOTUtMTQuMjc2IDIwLjY1LTYuOTU3LjA4LTE0LjM2NS0uMDItMjEuMjk4LS40My0xOS45MzItMS4xNi0yMS4xMTkgNS42NC0yMC43NDUgMjIuOCAxNi43NTUuNDUgMzQuOTc3LjEyIDUxLjg0OC4xNS00LjI4OCA2Ljc4LTkuNjU4IDE0LjEzLTE0LjI4MyAyMC43Ny0xMi41MDktLjA2LTI1LjAxOC4wOC0zNy41MjMuNDFsLjA4MyA1NC4wNS4wMzQgMzAuOTFjLTcuODgyIDQuNzktMTQuMzM1IDkuNTItMjIuNzExIDE0LjMzLS42MDktMzIuMzIuNTgyLTY2LjgyLjI2NS05OS42NmwtMzIuNjg5LjA5YzQuMzE5LTcuMjcgOC45MDEtMTQuMDYgMTMuNTg2LTIxLjA4bDE5LjI3NS4wNi0uMzc2LTI0LjRjOS4wMS02LjI5IDE4LjkzMS0xMi42NSAyOC4xMjItMTguNzh6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTEyMTMuMTcgMTMzNS4wOWwyMC41OC0uMDFjLS4wOCAxNC4wNC0uMDYgMjguMDcuMDUgNDIuMTFsMzguNDIuMTV2MjAuNDNsLTM4LjMxLjA5Yy0uMjYgMTMuMDQtMi4wMiA2MC45NCAxLjg2IDc0LjExIDEuNjkgNS43NCAyNS44NCAyLjMzIDM1LjI1IDMuNDhsMS4zMyAxLjQ4LS4xNCAxOC41NWMtNC41Ni4xMy05LjEzLjI0LTEzLjY5LjMzLTE3LjMyLjMyLTQxLjkyLS4xMy00NC4yNy0yMy44OC0yLjM0LTIzLjU4LTEuMTUtNTAuMS0xLjA4LTc0LjA0bC0xOS45LjA3LS4wNy0yMC42NSAxOS44NC0uMDguMTMtNDIuMTR6Ii8+CiAgICAgICAgPHBhdGggZmlsbD0iI2YyYjcwNSIgZD0iTTE1NDEuOTYgMTM3Ny4zNWMxOC0uNjkgNDIuMTQtLjQxIDYwLjE2LjE2bC0uMDMgMjAuMmMtOC43Ny4xNy01NS45NC0yLjItNjEuMDIgMi40NC02LjA2IDUuNTQtMy41MSA0NS45NC0zLjQ4IDU2LjM1LjAzIDEzLjA0LS4wMSAyNi4wOS0uMTIgMzkuMTMtNi42LjI1LTEzLjY2LjI0LTIwLjMuMzYtLjAxLTE4LjA2LTMuMi05MC4zOSAzLjI1LTEwMi43IDQuNDEtOC40MiAxMi43Ni0xMy4yMiAyMS41NC0xNS45NHoiLz4KICAgICAgPC9zdmc+">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0d12;
+      --bg-alt: #0d1117;
+      --surface: #131822;
+      --surface-2: #171d29;
+      --border: #232a38;
+      --text: #e8eaed;
+      --text-dim: #8892a0;
+      --text-faint: #5a6272;
+      --accent: #f2b705;
+      --accent-soft: rgba(242, 183, 5, .13);
+      --accent2: #7c8cf8;
+      --green: #4ade80;
+      --red: #f2555a;
+      --mono: 'JetBrains Mono', monospace;
+      --sans: 'Inter', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* focus visibility */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* ---------- NAV ---------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(10, 13, 18, .78);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 28px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: .02em;
+    }
+
+    .brand svg {
+      width: 50px;
+      height: 50px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .brand .dot {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-links a::before {
+      content: './';
+      color: var(--accent);
+      opacity: 0;
+      transition: opacity .2s;
+    }
+
+    .nav-links a:hover::before {
+      opacity: 1;
+    }
+
+    .nav-links {
+      list-style: none;
+    }
+
+    .navlist {
+      display: flex;
+      gap: 26px;
+    }
+
+    @media (max-width:640px) {
+      .navlist {
+        display: none;
+      }
+    }
+
+    /* ---------- HERO / CODE EDITOR ---------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 140px 0 80px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(600px 300px at 15% 10%, rgba(242, 183, 5, .06), transparent 60%),
+        radial-gradient(500px 260px at 85% 30%, rgba(124, 140, 248, .05), transparent 60%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow .blip {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 3px rgba(74, 222, 128, .18);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: .4;
+      }
+    }
+
+    .editor {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .6);
+      max-width: 720px;
+    }
+
+    .editor-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .editor-bar .tf {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .tf.r {
+      background: #f2555a
+    }
+
+    .tf.y {
+      background: #f2b705
+    }
+
+    .tf.g {
+      background: #4ade80
+    }
+
+    .editor-tab {
+      margin-left: 14px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .editor-tab::before {
+      content: '●';
+      color: var(--accent);
+      font-size: 8px;
+    }
+
+    .editor-body {
+      padding: 26px 28px 30px;
+      font-family: var(--mono);
+      font-size: 14.5px;
+      line-height: 1.85;
+      min-height: 290px;
+    }
+
+    .ln {
+      color: var(--text-faint);
+      display: inline-block;
+      width: 22px;
+      user-select: none;
+    }
+
+    .code-line {
+      white-space: pre;
+    }
+
+    .kw {
+      color: var(--accent2);
+    }
+
+    .str {
+      color: var(--green);
+    }
+
+    .fn {
+      color: var(--accent);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 17px;
+      background: var(--accent);
+      margin-left: 2px;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .hero-sub {
+      max-width: 600px;
+      margin-top: 28px;
+      color: var(--text-dim);
+      font-size: 15.5px;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      font-family: var(--mono);
+      font-size: 13.5px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      transition: all .2s;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #141414;
+      font-weight: 700;
+      border-color: var(--accent);
+    }
+
+    .btn.primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .btn.ghost {
+      color: var(--text);
+    }
+
+    .btn.ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 110px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .sec-head {
+      margin-bottom: 52px;
+    }
+
+    .sec-tag {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--accent);
+      letter-spacing: .04em;
+      margin-bottom: 10px;
+    }
+
+    .sec-tag::before {
+      content: '// ';
+      color: var(--text-faint);
+    }
+
+    .sec-title {
+      font-family: var(--mono);
+      font-size: clamp(24px, 3.4vw, 32px);
+      font-weight: 700;
+      letter-spacing: -.01em;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    @media (max-width:760px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .about-text p {
+      color: var(--text-dim);
+      margin-bottom: 16px;
+      font-size: 15.5px;
+    }
+
+    .about-text strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card .label {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--text-faint);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .stat-card .value {
+      font-family: var(--mono);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    /* SKILLS — package.json style */
+    .pkg {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 28px;
+      font-family: var(--mono);
+      font-size: 14px;
+    }
+
+    .pkg-line {
+      color: var(--text-faint);
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .skill-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .skill-name {
+      color: var(--text);
+      min-width: 170px;
+    }
+
+    .skill-name .q {
+      color: var(--text-faint);
+    }
+
+    .skill-name .v {
+      color: var(--green);
+    }
+
+    .bar-track {
+      flex: 1;
+      height: 6px;
+      background: var(--surface-2);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent2), var(--accent));
+      border-radius: 4px;
+      transition: width 1.1s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    .skill-pct {
+      font-family: var(--mono);
+      color: var(--text-dim);
+      min-width: 42px;
+      text-align: right;
+    }
+
+    /* PROJECTS — file explorer style */
+    .proj-list {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .proj-item {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 18px;
+      align-items: center;
+      padding: 20px 24px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      transition: background .2s;
+      cursor: pointer;
+    }
+
+    .proj-item:last-child {
+      border-bottom: none;
+    }
+
+    .proj-item:hover {
+      background: var(--surface-2);
+    }
+
+    .folder-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .proj-name {
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .proj-name .ext {
+      color: var(--text-faint);
+      font-weight: 400;
+    }
+
+    .proj-desc {
+      color: var(--text-dim);
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+
+    .proj-tags {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--accent2);
+      background: rgba(124, 140, 248, .1);
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .proj-arrow {
+      font-family: var(--mono);
+      color: var(--text-faint);
+      font-size: 18px;
+      transition: transform .2s, color .2s;
+    }
+
+    .proj-item:hover .proj-arrow {
+      transform: translateX(4px);
+      color: var(--accent);
+    }
+
+    @media (max-width:600px) {
+      .proj-item {
+        grid-template-columns: auto 1fr;
+      }
+
+      .proj-arrow {
+        display: none;
+      }
+    }
+
+    /* ROADMAP — git log style */
+    .log {
+      position: relative;
+      padding-left: 26px;
+    }
+
+    .log::before {
+      content: '';
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      bottom: 6px;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .commit {
+      position: relative;
+      padding-bottom: 34px;
+    }
+
+    .commit:last-child {
+      padding-bottom: 0;
+    }
+
+    .commit::before {
+      content: '';
+      position: absolute;
+      left: -26px;
+      top: 4px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--accent2);
+    }
+
+    .commit.done::before {
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .commit-hash {
+      font-family: var(--mono);
+      color: var(--text-faint);
+      font-size: 12px;
+    }
+
+    .commit-msg {
+      font-family: var(--mono);
+      font-size: 15px;
+      color: var(--text);
+      margin: 4px 0 2px;
+      font-weight: 600;
+    }
+
+    .commit-status {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 6px;
+    }
+
+    .commit-status.pending {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .commit-status.done {
+      color: var(--green);
+      background: rgba(74, 222, 128, .1);
+    }
+
+    /* CONTACT */
+    .contact-term {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 30px;
+      font-family: var(--mono);
+      font-size: 14px;
+    }
+
+    .contact-term .row {
+      margin-bottom: 10px;
+      color: var(--text-dim);
+    }
+
+    .contact-term .prompt {
+      color: var(--green);
+    }
+
+    .contact-term .arg {
+      color: var(--accent2);
+    }
+
+    .contact-term a {
+      color: var(--text);
+      border-bottom: 1px dashed var(--text-faint);
+      transition: color .2s, border-color .2s;
+    }
+
+    .contact-term a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    footer {
+      padding: 36px 0 60px;
+      text-align: center;
+      color: var(--text-faint);
+      font-family: var(--mono);
+      font-size: 12.5px;
+    }
+
+    /* ---------- CYBER RAIN BACKGROUND ---------- */
+    #cyber-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      background: var(--bg);
+    }
+
+    header,
+    main,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <canvas id="cyber-bg"></canvas>
+
+  <header>
+    <nav>
+      <div class="brand">
+        <svg viewBox="0 0 2008 2048" xmlns="http://www.w3.org/2000/svg">
+          <path fill="#0a0d12" d="M0 0h2008v2048H0z" />
+          <path fill="#f2b705"
+            d="M1161.58 707.916c19.35-1.275 55.79-.021 76.76-.038l158.58-.137c-24.76 29.184-51.62 65.305-75.45 95.901-34.76-1.256-71.4.354-106.29-.278-14.09-.255-29.69.552-43.63-.38-11.11 5.819-28.39 17.072-39.58 23.896-24.69 15.176-49.51 30.121-74.47 44.834 1.31 24.898.35 58.862.37 84.329 37.54-21.358 74.91-46.346 112.54-67.672 14.99.888 32.93.061 48.19.301 39.28.617 79.37-.817 118.55-.149-25.06 31.805-50.31 63.458-75.76 94.958-6.12.768-24-.386-31.03-.384l-60.42-.096-112.83 67.86c1.1 19-.29 40.21-.29 59.34l.07 91.9c-9.37 5.16-22.61 14.2-31.86 20.13l-64.73 41.7c-.84-49.84-.06-101.7-.03-151.69l-.02-294.234c66.28-37.569 133.96-72.832 200.33-110.79z" />
+          <path fill="#f2b705"
+            d="M1009.54 426.958c25.83 17.242 56.66 35.126 83.36 51.756l176.74 110.379c-32.68 17.287-67.77 34.602-99.85 52.33l-160.37-97.955c-61.04 38.942-124.46 77.391-186.08 115.664l-50.01 30.992c-7.58 4.709-21.58 12.912-28.01 18.239l-.08 197.042-.1 51.201c-.02 6.253-.49 22.514.56 28.099-10.25 6.043-24.84 14.949-34.48 21.105-7.11 4.53-53.75 37.54-57.41 37.87 2.67 2.44 4.42 3.74 6.33 6.86l-9.92-6.04c-1.54-99.634 1.41-199.99.28-299.689-.36-31.322.85-63.233-.12-94.462 8.85-6.214 23.81-14.852 33.36-20.722l65.38-40.38c85.98-53.674 175.38-107.752 260.41-162.289z" />
+          <path fill="#f2b705"
+            d="M745.709 984.705c7.709 3.507 20.417 11.865 27.978 16.525l46.719 28.74c35.885 21.98 84.059 49.29 117.833 72.51l-.149 120-166.257-127.43c-23.596-14.41-48.983-30.86-72.683-44.51-1.911-3.12-3.656-4.42-6.327-6.86 3.652-.33 50.294-33.34 57.404-37.87 9.64-6.156 24.23-15.062 33.87-19.105z" />
+          <path fill="#f2b705"
+            d="M506.982 1377.32c15.626-.37 68.593-3.37 80.078 4.59 6.847 4.74 12.425 12.28 13.624 20.62 1.1 7.66.973 60.16-.207 67.24-.905 5.43-2.779 10.63-6.141 15.03-5.154 6.74-12.17 9.8-20.377 10.83-16.112-.04-66.16 3.7-78.114-3.35-6.42-3.78-11.826-10.14-13.364-17.54-2.606-12.54-2.152-59.3-.294-72.54.595-4.24 1.526-8.19 3.929-11.79 4.819-7.23 12.575-11.29 20.866-13.09z" />
+          <path fill="#0a0d12"
+            d="M505.386 1398.04c12.19-.46 64.751-2.96 72.66 2.74 2.339 1.68 2.508 6.78 2.661 9.43.512 8.89-.401 17.96-.395 26.88.006 10.27 1.703 21.39-.327 31.5-.493 2.46-1.776 3.91-3.4 5.73-7.121 1.5-63.659 1.77-70.309-.13-2.407-2.48-4.383-7.37-4.261-10.66.51-13.82-4.057-55.77 3.371-65.49z" />
+          <path fill="#f2b705"
+            d="M1036.24 1377.26c20.33-.11 40.71-.26 61.03-.23 11.03.02 21.07.55 29.04 9.1 4.16 4.55 7.07 10.12 8.43 16.14 1.95 8.51 1.27 25.59 1.22 34.79-.01 19.47-.26 38.95-.76 58.41-15.31.74-33.52.13-48.99.12-14.93-.02-45.01 2.68-57.29-3.38-20.33-15.48-14.39-42.34-13.99-65.93 33.03-.5 66.82-.14 99.9-.13.11-4.85 1.78-21.97-2-25.31-6.08-5.39-78.06-2.98-90.98-2.94l14.39-20.64z" />
+          <path fill="#0a0d12"
+            d="M1035.34 1446.14l79.59.06-.13 28.92c-13.64.07-67.44 2.17-76.96-2.6-3.75-4.39-2.55-19.88-2.5-26.38z" />
+          <path fill="#f2b705"
+            d="M1672.07 1377.2c21.24-.09 47.08-1.16 67.91.33 33.67 2.41 27.06 43.75 26.71 68.68-32.48.39-65.66-.67-97.92.32l-.11 4.36c-.87 35.39 15.06 24.13 45.84 24.28l52.36-.03-.14 20c-15.85.92-92.51 2.44-102.06-1.84-6.19-2.78-12.69-9.47-14.77-16-3.73-11.77-4.27-73.94 1.33-84.41 4.38-8.18 12.24-12.97 20.85-15.69z" />
+          <path fill="#0a0d12"
+            d="M1672.57 1398.09c21.38-1.1 43.91-.12 65.35-.05 11.13.03 8.93 19.45 7.75 26.94l-1.64 1.13-75.25.16-.09-2.55c-.33-9.19-2.19-19.13 3.88-25.63z" />
+          <path fill="#f2b705"
+            d="M850.736 1377.4c.793-.03 1.587-.06 2.381-.09 16.447-.46 33.962.29 50.215-.34 48.346-1.88 39.989 34.38 39.604 69.35-31.2.94-65.629-.1-97.301.16-.055 7.26-2.226 29.73 10.091 29.38 12.363-.34 24.361-.75 36.804-.68l50.168-.01.044 20.22c-29.895 1.16-60.861.07-90.754.21-10.002.81-24.586-10.5-25.614-20.7-2.373-23.54-2.008-50.81-.376-74.42.793-11.47 14.003-20.91 24.738-23.08z" />
+          <path fill="#0a0d12"
+            d="M849.747 1398.12c21.305-1.61 45.832.11 67.316.06 8.615-.02 7.02 22.14 5.77 27.15l-1.688.8-75.452.13c-.247-9.86-2.099-20.86 4.054-28.14z" />
+          <path fill="#f2b705"
+            d="M319.584 1377.39c31.786-.4 63.575-.38 95.36.08l.054 20.34c-12.736.07-87.506-.76-94.785.92-5.574 5.56-5.619 68.22-1.99 73.9 7.049 4.33 32.737 2.68 42.277 2.56l54.48.01-.037 20.28c-16.135.94-92.268 2.12-102.137-1.78-6.345-2.51-12.8-9.08-15.147-15.48-3.595-9.8-3.748-76.33 1.018-85.21 4.276-7.98 12.35-13.3 20.907-15.62z" />
+          <path fill="#f2b705"
+            d="M1336.57 1377.2c6.93-.12 12.72.11 19.66.48.4 15.49-2.61 84.52 2.27 93.41 1.51 2.76 3.45 3.18 6.37 3.79 5.52 1.14 51.38 1.06 58.5.36 2.43-.24 6.76-.74 8.52-2.61 5.18-5.49 2.84-83.53 2.81-95.38 6.87-.18 13.37.06 20.24.28l.19 22.72c.15 23.77 1.08 48.44-.73 72.01-.66 8.64-10.52 20.48-19.31 22.09-17.57 3.23-35.95.34-53.93 1.52-11.6.77-27.94 1.31-36.17-8.29-2.53-2.98-7.29-8.63-7.56-12.63-1.97-29.93-1.2-68.05-.86-97.75z" />
+          <path fill="#f2b705"
+            d="M722.539 1333.97c15.908-.5 34.57.06 50.688.13-4.839 6.38-9.738 13.95-14.276 20.65-6.957.08-14.365-.02-21.298-.43-19.932-1.16-21.119 5.64-20.745 22.8 16.755.45 34.977.12 51.848.15-4.288 6.78-9.658 14.13-14.283 20.77-12.509-.06-25.018.08-37.523.41l.083 54.05.034 30.91c-7.882 4.79-14.335 9.52-22.711 14.33-.609-32.32.582-66.82.265-99.66l-32.689.09c4.319-7.27 8.901-14.06 13.586-21.08l19.275.06-.376-24.4c9.01-6.29 18.931-12.65 28.122-18.78z" />
+          <path fill="#f2b705"
+            d="M1213.17 1335.09l20.58-.01c-.08 14.04-.06 28.07.05 42.11l38.42.15v20.43l-38.31.09c-.26 13.04-2.02 60.94 1.86 74.11 1.69 5.74 25.84 2.33 35.25 3.48l1.33 1.48-.14 18.55c-4.56.13-9.13.24-13.69.33-17.32.32-41.92-.13-44.27-23.88-2.34-23.58-1.15-50.1-1.08-74.04l-19.9.07-.07-20.65 19.84-.08.13-42.14z" />
+          <path fill="#f2b705"
+            d="M1541.96 1377.35c18-.69 42.14-.41 60.16.16l-.03 20.2c-8.77.17-55.94-2.2-61.02 2.44-6.06 5.54-3.51 45.94-3.48 56.35.03 13.04-.01 26.09-.12 39.13-6.6.25-13.66.24-20.3.36-.01-18.06-3.2-90.39 3.25-102.7 4.41-8.42 12.76-13.22 21.54-15.94z" />
+        </svg>
+        <span>cofeature<span class="dot">.</span>dev</span>
+      </div>
+      <ul class="navlist">
+        <li><a href="#about">about</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#roadmap">roadmap</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="eyebrow"><span class="blip"></span> mavjud / open to work</div>
+
+      <div class="editor">
+        <div class="editor-bar">
+          <span class="tf r"></span><span class="tf y"></span><span class="tf g"></span>
+          <span class="editor-tab">about-me.js</span>
+        </div>
+        <div class="editor-body" id="typeTarget"></div>
+      </div>
+
+      <p class="hero-sub reveal" id="heroSub">
+        Frontend yo'nalishida rivojlanayotgan dasturchiman. HTML, CSS, JavaScript va Bootstrap bilan
+        interfeys quraman, ishlash jarayonimda esa sun'iy intellektdan faol foydalanib, kodni tezroq
+        va sifatliroq yozishga harakat qilaman.
+      </p>
+      <div class="hero-cta reveal" id="heroCta">
+        <a href="#projects" class="btn primary">Loyihalarni ko'rish</a>
+        <a href="#contact" class="btn ghost">Bog'lanish</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="sec-tag">whoami</div>
+          <h2 class="sec-title">Men haqimda</h2>
+        </div>
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              Salom! Men <strong>frontend</strong> yo'nalishida o'zimni rivojlantirayotgan boshlang'ich
+              dasturchiman. Veb-saytlarni <strong>HTML</strong> va <strong>CSS</strong> yordamida qurishni,
+              <strong>JavaScript</strong> bilan interaktiv qilishni va <strong>Bootstrap</strong> orqali
+              tez va tartibli dizayn yaratishni o'rganmoqdaman.
+            </p>
+            <p>
+              Ishimning muhim qismi — sun'iy intellekt bilan hamkorlikda ishlash. AI'dan kod yozishda,
+              xatolarni topishda va yangi narsalarni tezroq o'rganishda kuchli vosita sifatida
+              foydalanaman, bu esa o'rganish jarayonimni sezilarli tezlashtiryapti.
+            </p>
+            <p>
+              Maqsadim — puxta bilimga ega frontend dasturchi bo'lish, real loyihalarda ishlash va
+              kelajakda zamonaviy freymvorklar (masalan, React) bilan ham chuqur tanishish.
+            </p>
+          </div>
+          <div>
+            <div class="stat-card">
+              <div class="label">Yo'nalish</div>
+              <div class="value">Frontend Developer</div>
+            </div>
+            <div class="stat-card">
+              <div class="label">Asosiy vositalar</div>
+              <div class="value">HTML · CSS · JS · Bootstrap</div>
+            </div>
+            <div class="stat-card">
+              <div class="label">Ish uslubi</div>
+              <div class="value">AI bilan hamkorlikda</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="sec-tag">skills.json</div>
+          <h2 class="sec-title">Ko'nikmalarim</h2>
+        </div>
+        <div class="pkg reveal">
+          <div class="pkg-line">{</div>
+          <div style="padding-left:18px;">
+            <div class="pkg-line">"dependencies"<span style="color:var(--text-dim)">: {</span></div>
+            <div style="padding-left:18px;">
+
+              <div class="skill-row">
+                <div class="skill-name"><span class="q">"</span>html<span class="q">"</span><span
+                    style="color:var(--text-dim)">:</span> <span class="v">100%</span></div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-pct="100"></div>
+                </div>
+                <div class="skill-pct">100%</div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-name"><span class="q">"</span>css<span class="q">"</span><span
+                    style="color:var(--text-dim)">:</span> <span class="v">94%</span></div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-pct="94"></div>
+                </div>
+                <div class="skill-pct">94%</div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-name"><span class="q">"</span>javascript<span class="q">"</span><span
+                    style="color:var(--text-dim)">:</span> <span class="v">74%</span></div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-pct="74"></div>
+                </div>
+                <div class="skill-pct">74%</div>
+              </div>
+
+              <div class="skill-row">
+                <div class="skill-name"><span class="q">"</span>ai-collab<span class="q">"</span><span
+                    style="color:var(--text-dim)">:</span> <span class="v">100%</span></div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-pct="100"></div>
+                </div>
+                <div class="skill-pct">100%</div>
+              </div>
+
+            </div>
+            <div class="pkg-line">}</div>
+          </div>
+          <div class="pkg-line">}</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="sec-tag">ls ./projects</div>
+          <h2 class="sec-title">Loyihalar</h2>
+        </div>
+        <div class="proj-list reveal">
+
+          <a class="proj-item" href="https://coinstatuz.vercel.app/" target="_blank" rel="noopener">
+            <div class="folder-icon">▤</div>
+            <div>
+              <div class="proj-name">Crypto live dashboard <span class="ext">/</span></div>
+              <div class="proj-desc">Ushbu vizit-kartochka sayti — HTML, CSS va JS asosida qurilgan, AI yordamida ishlab
+                chiqilgan.</div>
+              <div class="proj-tags"><span class="tag">html</span><span class="tag">css</span><span
+                  class="tag">js</span></div>
+            </div>
+            <div class="proj-arrow">→</div>
+          </a>
+
+          <a class="proj-item" href="https://aesthetic-rabanadas-266489.netlify.app/" target="_blank" rel="noopener">
+            <div class="folder-icon">▤</div>
+            <div>
+              <div class="proj-name">todo-list-app <span class="ext">/</span></div>
+              <div class="proj-desc">Vazifalarni qo'shish, belgilash va o'chirish imkonini beruvchi </div>
+              <div class="proj-tags"><span class="tag">javascript</span><span class="tag">bootstrap</span></div>
+            </div>
+            <div class="proj-arrow">→</div>
+          </a>
+
+          <a class="proj-item" href="https://scintillating-bienenstitch-96022a.netlify.app/" target="_blank" rel="noopener">
+            <div class="folder-icon">▤</div>
+            <div>
+              <div class="proj-name">Mini gaming project <span class="ext">/</span></div>
+              <div class="proj-desc">Slot o’yinlarini bepul (virtual kredit bilan) o’ynash. Telefon va kompyuterda
+                ishlash.
+                🔍 O’yinlarni qidirish yoki kategoriyalar bo’yicha ko’rish (agar qo’shilgan bo’lsa)</div>
+              <div class="proj-tags"><span class="tag">html </span><span class="tag">css</span><span class="tag">js </span></div>
+            </div>
+            <div class="proj-arrow">→</div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="sec-tag">git log --future</div>
+          <h2 class="sec-title">Kelajakdagi rejalar</h2>
+        </div>
+        <div class="log reveal">
+
+          <div class="commit done">
+            <div class="commit-hash">a1f9c2e</div>
+            <div class="commit-msg">HTML, CSS va JavaScript asoslarini o'zlashtirish</div>
+            <span class="commit-status done">bajarildi</span>
+          </div>
+
+          <div class="commit done">
+            <div class="commit-hash">d47b810</div>
+            <div class="commit-msg">Bootstrap bilan tez va tartibli layoutlar qurish</div>
+            <span class="commit-status done">bajarildi</span>
+          </div>
+
+          <div class="commit">
+            <div class="commit-hash">7c02e4f</div>
+            <div class="commit-msg">React asoslarini o'rganish va kichik loyihalar qilish</div>
+            <span class="commit-status pending">rejalashtirilgan</span>
+          </div>
+
+          <div class="commit">
+            <div class="commit-hash">92a1d3b</div>
+            <div class="commit-msg">Git/GitHub bilan ishlashni chuqurlashtirish</div>
+            <span class="commit-status pending">rejalashtirilgan</span>
+          </div>
+
+          <div class="commit">
+            <div class="commit-hash">f5e6091</div>
+            <div class="commit-msg">Real mijoz loyihalarida ishlab, portfolioga qo'shish</div>
+            <span class="commit-status pending">rejalashtirilgan</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="sec-tag">contact --help</div>
+          <h2 class="sec-title">Bog'lanish</h2>
+        </div>
+        <div class="contact-term reveal">
+          <div class="row"><span class="prompt">$</span> contact <span class="arg">--email</span> <a
+              href="https://t.me/cofeature_projects">projects</a></div>
+          <div class="row"><span class="prompt">$</span> contact <span class="arg">--telegram</span> <a
+              href="https://t.me/cofeature" target="_blank" rel="noopener">@cofeature</a></div>
+          <div class="row"><span class="prompt">$</span> contact <span class="arg">--github</span> <a
+              href="https://github.com/abduqodir8008-end" target="_blank"
+              rel="noopener">github.com/abduqodir8008-end</a></div>
+          <div class="row" style="margin-bottom:0;"><span class="prompt">$</span> <span class="cursor"
+              style="height:14px;"></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 · yasalgan HTML, CSS, JS va AI yordamida</footer>
+
+  <script>
+    // cyber background — calm starfield in space
+    (function () {
+      const canvas = document.getElementById('cyber-bg');
+      const ctx = canvas.getContext('2d');
+      let w, h, stars, shooting = [];
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        const count = Math.floor((w * h) / 3800);
+        stars = new Array(count).fill(0).map(() => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 1.3 + 0.3,
+          baseAlpha: Math.random() * 0.5 + 0.35,
+          phase: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.015 + 0.006,
+          drift: Math.random() * 0.04 + 0.01
+        }));
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function maybeSpawnShootingStar() {
+        if (!reduceMotion && shooting.length < 1 && Math.random() < 0.006) {
+          const startX = Math.random() * w * 0.6;
+          const startY = Math.random() * h * 0.35;
+          shooting.push({
+            x: startX, y: startY,
+            len: Math.random() * 90 + 60,
+            speed: Math.random() * 9 + 8,
+            angle: Math.PI / 5,
+            life: 1
+          });
+        }
+      }
+
+      function draw(t) {
+        ctx.fillStyle = '#0a0d12';
+        ctx.fillRect(0, 0, w, h);
+
+        // subtle nebula glow
+        const g1 = ctx.createRadialGradient(w * 0.18, h * 0.12, 0, w * 0.18, h * 0.12, Math.max(w, h) * 0.5);
+        g1.addColorStop(0, 'rgba(242,183,5,0.05)');
+        g1.addColorStop(1, 'rgba(242,183,5,0)');
+        ctx.fillStyle = g1;
+        ctx.fillRect(0, 0, w, h);
+
+        const g2 = ctx.createRadialGradient(w * 0.85, h * 0.3, 0, w * 0.85, h * 0.3, Math.max(w, h) * 0.45);
+        g2.addColorStop(0, 'rgba(124,140,248,0.05)');
+        g2.addColorStop(1, 'rgba(124,140,248,0)');
+        ctx.fillStyle = g2;
+        ctx.fillRect(0, 0, w, h);
+
+        // stars
+        for (const s of stars) {
+          const twinkle = reduceMotion ? s.baseAlpha : s.baseAlpha + Math.sin(t * s.speed + s.phase) * 0.3;
+          ctx.globalAlpha = Math.max(0, Math.min(1, twinkle));
+          ctx.fillStyle = '#e8eaed';
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (!reduceMotion) {
+            s.y += s.drift;
+            if (s.y > h) { s.y = 0; s.x = Math.random() * w; }
+          }
+        }
+        ctx.globalAlpha = 1;
+
+        // shooting stars
+        maybeSpawnShootingStar();
+        shooting.forEach(sh => {
+          const dx = Math.cos(sh.angle) * sh.len;
+          const dy = Math.sin(sh.angle) * sh.len;
+          const grad = ctx.createLinearGradient(sh.x, sh.y, sh.x - dx, sh.y - dy);
+          grad.addColorStop(0, `rgba(242,183,5,${sh.life})`);
+          grad.addColorStop(1, 'rgba(242,183,5,0)');
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(sh.x, sh.y);
+          ctx.lineTo(sh.x - dx, sh.y - dy);
+          ctx.stroke();
+
+          sh.x += Math.cos(sh.angle) * sh.speed;
+          sh.y += Math.sin(sh.angle) * sh.speed;
+          sh.life -= 0.012;
+        });
+        shooting = shooting.filter(sh => sh.life > 0 && sh.x < w + 100 && sh.y < h + 100);
+
+        requestAnimationFrame(draw);
+      }
+
+      if (!reduceMotion) {
+        requestAnimationFrame(draw);
+      } else {
+        draw(0);
+      }
+    })();
+
+    // typing effect for hero code block
+    const lines = [
+      { parts: [{ t: 'const ', c: 'kw' }, { t: 'developer', c: '' }, { t: ' = {', c: '' }] },
+      { parts: [{ t: '  name: ', c: '' }, { t: '"Abduqodir"', c: 'str' }, { t: ',', c: '' }] },
+      { parts: [{ t: '  role: ', c: '' }, { t: '"Frontend Developer"', c: 'str' }, { t: ',', c: '' }] },
+      { parts: [{ t: '  stack: [', c: '' }, { t: '"HTML"', c: 'str' }, { t: ', ', c: '' }, { t: '"CSS"', c: 'str' }, { t: ', ', c: '' }, { t: '"JS"', c: 'str' }, { t: ', ', c: '' }, { t: '"Bootstrap"', c: 'str' }, { t: '],', c: '' }] },
+      { parts: [{ t: '  tool: ', c: '' }, { t: '"AI bilan ishlash"', c: 'str' }, { t: ',', c: '' }] },
+      { parts: [{ t: '  status: ', c: '' }, { t: '"o\u2019rganish davomida..."', c: 'str' }] },
+      { parts: [{ t: '};', c: '' }] },
+    ];
+
+    const target = document.getElementById('typeTarget');
+    let lineIdx = 0, partIdx = 0, charIdx = 0;
+    const speed = 16;
+
+    function renderStatic() {
+      let html = '';
+      for (let i = 0; i < lineIdx; i++) {
+        html += `<div class="code-line"><span class="ln">${i + 1}</span>` + lines[i].parts.map(p => `<span class="${p.c}">${p.t}</span>`).join('') + `</div>`;
+      }
+      return html;
+    }
+
+    function typeStep() {
+      if (lineIdx >= lines.length) {
+        target.innerHTML = renderStatic();
+        const last = document.createElement('div');
+        last.innerHTML = '<span class="ln">&nbsp;</span><span class="cursor"></span>';
+        target.appendChild(last);
+        revealHero();
+        return;
+      }
+      const line = lines[lineIdx];
+      let html = renderStatic();
+      let liveParts = '';
+      for (let p = 0; p < partIdx; p++) { liveParts += `<span class="${line.parts[p].c}">${line.parts[p].t}</span>`; }
+      const curPart = line.parts[partIdx];
+      if (curPart) {
+        liveParts += `<span class="${curPart.c}">${curPart.t.slice(0, charIdx)}</span><span class="cursor"></span>`;
+      }
+      html += `<div class="code-line"><span class="ln">${lineIdx + 1}</span>${liveParts}</div>`;
+      target.innerHTML = html;
+
+      if (curPart && charIdx < curPart.t.length) {
+        charIdx++;
+        setTimeout(typeStep, speed + Math.random() * 22);
+      } else if (curPart) {
+        partIdx++; charIdx = 0;
+        setTimeout(typeStep, 40);
+      } else {
+        lineIdx++; partIdx = 0; charIdx = 0;
+        setTimeout(typeStep, 90);
+      }
+    }
+    typeStep();
+
+    function revealHero() {
+      document.getElementById('heroSub').classList.add('show');
+      document.getElementById('heroCta').classList.add('show');
+    }
+
+    // scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add('show');
+          if (en.target.querySelector('.bar-fill')) {
+            en.target.querySelectorAll('.bar-fill').forEach(b => {
+              b.style.width = b.dataset.pct + '%';
+            });
+          }
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  </script>
+
+</body>
+
+</html>
